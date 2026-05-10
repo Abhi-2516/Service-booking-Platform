@@ -94,14 +94,6 @@ Let's build something meaningful together.
 
 ---
 
-## 📜 License
-This project is open-source and available under the **MIT License**.  
-Check the `LICENSE` file for more info. 
 
----
 
-## 📬 Contact
-Have feedback or questions?  
-📧 Email: [kushalzanzari@gmail.com](mailto:kushalzanzari@gmail.com)  
-🔗 LinkedIn: [Connect on LinkedIn](https://www.linkedin.com/in/kushal-z-a96535255/) 
 
